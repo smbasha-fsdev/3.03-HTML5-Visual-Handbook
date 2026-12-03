@@ -441,7 +441,7 @@ Please provide appropriate attribution if you reference or share this work.
 
 <div align="center">
 
-<a href="https://github.com/smbashadev">
+<a href="https://github.com/smbasha-fsdev">
 <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github">
 </a>
 
@@ -449,9 +449,6 @@ Please provide appropriate attribution if you reference or share this work.
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin">
 </a>
 
-<a href="https://shaikbasha-dev.github.io/Developer-Portfolio-Project/">
-<img src="https://img.shields.io/badge/Portfolio-Visit_Website-FF5722?style=for-the-badge">
-</a>
 
 </div>
 
